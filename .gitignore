@@ -1,0 +1,9 @@
+# Binaries
+budgetbit
+budgedBit/budgetbit
+
+# Objects
+*.o
+
+# Others
+.DS_Store
